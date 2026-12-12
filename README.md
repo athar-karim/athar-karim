@@ -78,4 +78,4 @@ The annual pay review end to end: rating calibration, parity, market position, b
 
 ## Contact
 
-[Portfolio](https://athar-karim.github.io/) · [LinkedIn](https://www.linkedin.com/in/athar-karim/) · [GitHub](https://github.com/athar-karim)
+[Portfolio](https://athar-karim.github.io/) · [CV (PDF)](https://athar-karim.github.io/Athar-Karim-CV.pdf) · [LinkedIn](https://www.linkedin.com/in/athar-karim/) · [GitHub](https://github.com/athar-karim)
