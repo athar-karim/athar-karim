@@ -63,14 +63,14 @@ The annual pay review end to end: rating calibration, parity, market position, b
 [Position priority score](https://athar-karim.github.io/position-priority-score/) ·
 [Nine-box talent grid with budget weights](https://athar-karim.github.io/nine-box-talent-grid/) ·
 [Problem register](https://athar-karim.github.io/problem-register/) ·
-[AI-assisted task board](https://athar-karim.github.io/task-board/)
+[Month-end task board](https://athar-karim.github.io/task-board/)
 
 ## How I build
 
 1. **Method first.** I frame the problem and design the rules before any code exists.
 2. **Checks built in.** Forecasts are back-tested, totals reconcile to the ledger, and exceptions are flagged for review.
 3. **Open logic.** Each demo page explains its inputs, rules and how to read the result.
-4. **AI where it helps, said plainly.** The people-analytics models were built by hand in Excel between 2022 and 2025. The newer finance tools were built with an AI coding assistant, to my designs and against my checks. Each page says which.
+4. **My idea, AI-assisted execution, my refinement.** I come up with the idea and the method, an AI coding assistant helps execute it, and I refine the result against the big picture and my checks. The people-analytics models (2022–2025) were built entirely by hand in Excel. Each page says which.
 
 ## Toolkit
 
