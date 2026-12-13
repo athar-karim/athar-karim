@@ -4,7 +4,7 @@
 
 🔗 **Portfolio and live demos: [athar-karim.github.io](https://athar-karim.github.io/)**
 
-Twenty-three working systems across revenue forecasting and planning, revenue operations, billing assurance, compensation, benefits, workforce analytics and personal finance, including Hisab, my Android finance app. Each demo runs in the browser on synthetic data, so you can change the inputs and watch the logic recalculate.
+Twenty-six working systems across revenue forecasting and planning, revenue operations, billing assurance, compensation, benefits, workforce analytics and personal finance, including Hisab, my Android finance app. Each demo runs in the browser on synthetic data, so you can change the inputs and watch the logic recalculate.
 
 ---
 
@@ -80,6 +80,9 @@ Leadership's top-down target against the teams' bottom-up plan, the stretch with
 [Position priority score](https://athar-karim.github.io/position-priority-score/) ·
 [Nine-box talent grid with budget weights](https://athar-karim.github.io/nine-box-talent-grid/) ·
 [Problem register](https://athar-karim.github.io/problem-register/) ·
+[C-STEAM task delegation kit](https://athar-karim.github.io/c-steam-delegation/) ·
+[Key-person capacity check](https://athar-karim.github.io/key-person-capacity/) ·
+[Decision split for reports](https://athar-karim.github.io/decision-split/) ·
 [Month-end task board](https://athar-karim.github.io/task-board/)
 
 **Apps**
