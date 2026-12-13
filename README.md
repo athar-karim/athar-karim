@@ -88,6 +88,16 @@ Leadership's top-down target against the teams' bottom-up plan, the stretch with
 **Apps**
 [Hisab: personal finance app for Android](https://athar-karim.github.io/hisab/)
 
+## Open-Source Repositories
+
+Five of the demos are published as public repos (MIT licence, synthetic data). Each repo links to its live demo.
+
+- [revenue-forecasting-engine](https://github.com/athar-karim/revenue-forecasting-engine): line-level revenue forecaster. Every client and price item is forecast on its own, with eight methods back-tested per line. [Live demo](https://athar-karim.github.io/forecasting-engine/)
+- [revenue-flash-dashboard](https://github.com/athar-karim/revenue-flash-dashboard): monthly revenue flash with a gross to invoiced to net waterfall, a versions ladder and a flash-to-ledger bridge. [Live demo](https://athar-karim.github.io/revenue-flash/)
+- [order-to-billing-revenue-assurance](https://github.com/athar-karim/order-to-billing-revenue-assurance): follows every implementation project from signed order to first billing, with one verdict per doubtful row. [Live demo](https://athar-karim.github.io/order-to-billing-check/)
+- [compensation-review-model](https://github.com/athar-karim/compensation-review-model): the annual pay review end to end, with rating calibration, internal parity, budget roll-up and a long-term incentive plan. Hand-built in Excel. [Live demo](https://athar-karim.github.io/compensation-review/)
+- [workforce-analytics-dashboard](https://github.com/athar-karim/workforce-analytics-dashboard): headcount, joiners and leavers, turnover and engagement survey results, with filters and drill-downs. Hand-built in Excel. [Live demo](https://athar-karim.github.io/workforce-dashboard/)
+
 ## How I build
 
 1. **Method first.** I frame the problem and design the rules before any code exists.
