@@ -4,7 +4,7 @@
 
 🔗 **Portfolio and live demos: [athar-karim.github.io](https://athar-karim.github.io/)**
 
-Nineteen working systems across revenue forecasting, revenue operations, billing assurance, compensation, benefits and workforce analytics. Each demo runs in the browser on synthetic data, so you can change the inputs and watch the logic recalculate.
+Twenty-three working systems across revenue forecasting and planning, revenue operations, billing assurance, compensation, benefits, workforce analytics and personal finance, including Hisab, my Android finance app. Each demo runs in the browser on synthetic data, so you can change the inputs and watch the logic recalculate.
 
 ---
 
@@ -35,6 +35,18 @@ Gross to invoiced to net revenue waterfall, a versions ladder and a flash-to-led
 The annual pay review end to end: rating calibration, parity, market position, budget roll-up and a long-term incentive plan.
 </td>
 </tr>
+<tr>
+<td width="50%" valign="top">
+<a href="https://athar-karim.github.io/hisab/"><img src="https://athar-karim.github.io/img/hisab.png" alt="Hisab personal finance app demo"></a>
+<b><a href="https://athar-karim.github.io/hisab/">Hisab: personal finance app (Android)</a></b><br>
+Forecasts your month end from every account and commitment. 62 features: voice and receipt capture, budgets, loans, payroll, tax working and an AI assistant. Live demo on synthetic data.
+</td>
+<td width="50%" valign="top">
+<a href="https://athar-karim.github.io/revenue-ambition-bridge/"><img src="https://athar-karim.github.io/img/revenue-ambition-bridge.png" alt="Revenue ambition planner demo"></a>
+<b><a href="https://athar-karim.github.io/revenue-ambition-bridge/">Revenue ambition planner</a></b><br>
+Leadership's top-down target against the teams' bottom-up plan, the stretch with an owner, new-sales scenarios and a five-year path.
+</td>
+</tr>
 </table>
 
 ## All systems
@@ -45,6 +57,11 @@ The annual pay review end to end: rating calibration, parity, market position, b
 [Revenue flash](https://athar-karim.github.io/revenue-flash/) ·
 [Client revenue executive summary](https://athar-karim.github.io/executive-summary/) ·
 [Invoice variance commentary](https://athar-karim.github.io/invoice-variance-commentary/)
+
+**Revenue planning and commercial decisions**
+[Revenue ambition planner](https://athar-karim.github.io/revenue-ambition-bridge/) ·
+[Price-increase impact and letter campaign](https://athar-karim.github.io/price-increase-impact/) ·
+[Acquisition cost and payback by cohort](https://athar-karim.github.io/acquisition-payback/)
 
 **Revenue operations and billing assurance**
 [Order to billing check](https://athar-karim.github.io/order-to-billing-check/) ·
@@ -65,6 +82,9 @@ The annual pay review end to end: rating calibration, parity, market position, b
 [Problem register](https://athar-karim.github.io/problem-register/) ·
 [Month-end task board](https://athar-karim.github.io/task-board/)
 
+**Apps**
+[Hisab: personal finance app for Android](https://athar-karim.github.io/hisab/)
+
 ## How I build
 
 1. **Method first.** I frame the problem and design the rules before any code exists.
@@ -74,7 +94,7 @@ The annual pay review end to end: rating calibration, parity, market position, b
 
 ## Toolkit
 
-`Excel modelling` `Python` `JavaScript` `SQL / SQLite` `C#` `PowerShell` `Time-series forecasting` `Applied encryption`
+`Excel modelling` `Python` `JavaScript` `Kotlin / Jetpack Compose` `SQL / SQLite` `C#` `PowerShell` `Time-series forecasting` `Applied encryption`
 
 ## Contact
 
