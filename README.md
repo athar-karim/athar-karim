@@ -91,7 +91,7 @@ Data Dummifier (private privacy tool for scrubbing confidential workbooks into s
 
 ## Open-Source Repositories
 
-The full source for all 24 live browser demos is public on GitHub in the [athar-karim.github.io](https://github.com/athar-karim/athar-karim.github.io) site repo. Fifteen of the demos are also published as standalone public repos (MIT licence, synthetic data), each with its own README, methodology notes and a link to its live demo.
+The full source for all 24 live browser demos is public on GitHub in the [athar-karim.github.io](https://github.com/athar-karim/athar-karim.github.io) site repo. Twenty-two of the demos are also published as standalone public repos (MIT licence, synthetic data), each with its own README, methodology notes and a link to its live demo.
 
 **Revenue Forecasting and Reporting**
 
@@ -104,11 +104,14 @@ The full source for all 24 live browser demos is public on GitHub in the [athar-
 **Revenue Planning and Commercial Decisions**
 
 - [Acquisition Cost and Payback by Cohort](https://github.com/athar-karim/acquisition-payback): What a deal costs to win, how each signing cohort survives to go-live, and payback three ways. [Live Demo](https://athar-karim.github.io/acquisition-payback/)
+- [Revenue Ambition Planner](https://github.com/athar-karim/revenue-ambition-bridge): Leadership's top-down target against the teams' bottom-up plan, the stretch by stream with an owner, new-sales scenarios and a five-year path. [Live Demo](https://athar-karim.github.io/revenue-ambition-bridge/)
+- [Price-Increase Impact and Letter Campaign](https://github.com/athar-karim/price-increase-impact): Each client's increase capped by its contract, valued against the forecast, with an impact ladder and the notice-letter campaign. [Live Demo](https://athar-karim.github.io/price-increase-impact/)
 
 **Revenue Operations and Billing Assurance**
 
 - [Order to Billing Revenue Assurance Check](https://github.com/athar-karim/order-to-billing-revenue-assurance): Every implementation project followed from signed order to first billing, with one verdict per doubtful row. [Live Demo](https://athar-karim.github.io/order-to-billing-check/)
 - [Billing Code Tree and Uptake Map](https://github.com/athar-karim/billing-code-and-uptake-map): A master billing-code list tested against real billing, plus a client × service uptake map with one reason per gap. [Live Demo](https://athar-karim.github.io/billing-code-and-uptake-map/)
+- [Managed-Services Revenue Check](https://github.com/athar-karim/managed-services-revenue-check): What was billed against what should have been billed, by service and client, with a rule-derived status and a reason for every unbilled item. [Live Demo](https://athar-karim.github.io/managed-services-revenue-check/)
 
 **Pay, Benefits, and Workforce**
 
@@ -122,6 +125,10 @@ The full source for all 24 live browser demos is public on GitHub in the [athar-
 - [C-STEAM Task Delegation Kit](https://github.com/athar-karim/c-steam-delegation): A year of hand-overs checked against six conditions: is late work the doer's fault or the brief's? [Live Demo](https://athar-karim.github.io/c-steam-delegation/)
 - [Decision Split for Reports](https://github.com/athar-karim/decision-split): What the analyst finishes, what the manager decides, and the cost of mixing them. [Live Demo](https://athar-karim.github.io/decision-split/)
 - [Key-Person Capacity Check](https://github.com/athar-karim/key-person-capacity): Load, overtime and single-point critical work for the experts teams lean on. [Live Demo](https://athar-karim.github.io/key-person-capacity/)
+- [Position Priority Score](https://github.com/athar-karim/position-priority-score): Open positions scored from seven weighted factors, with the driver behind each rank and the recruiters' weekly focus list. [Live Demo](https://athar-karim.github.io/position-priority-score/)
+- [Nine-Box Talent Grid with Budget Weights](https://github.com/athar-karim/nine-box-talent-grid): Potential scored from weighted, evidence-based factors, and a 100-point budget split across the nine boxes. [Live Demo](https://athar-karim.github.io/nine-box-talent-grid/)
+- [Problem Register](https://github.com/athar-karim/problem-register): Each problem from noticed to root cause, chosen fix, correction and prevention, with what is open, ageing and recurring. [Live Demo](https://athar-karim.github.io/problem-register/)
+- [Month-End Task Board](https://github.com/athar-karim/task-board): Month-end tasks sorted into what needs you and what Claude can prepare, with a day plan, recurring close tasks and completed work. [Live Demo](https://athar-karim.github.io/task-board/)
 
 **Portfolio Site**
 
