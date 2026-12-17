@@ -91,13 +91,40 @@ Data Dummifier (private privacy tool for scrubbing confidential workbooks into s
 
 ## Open-Source Repositories
 
-The full source for all 24 live browser demos is public on GitHub in the [athar-karim.github.io](https://github.com/athar-karim/athar-karim.github.io) site repo. Five of the demos are also published as standalone public repos (MIT licence, synthetic data), and each links to its live demo.
+The full source for all 24 live browser demos is public on GitHub in the [athar-karim.github.io](https://github.com/athar-karim/athar-karim.github.io) site repo. Fifteen of the demos are also published as standalone public repos (MIT licence, synthetic data), each with its own README, methodology notes and a link to its live demo.
 
-- [revenue-forecasting-engine](https://github.com/athar-karim/revenue-forecasting-engine): Line-Level Revenue Forecaster. Every client and price item is forecast on its own, with eight methods back-tested per line. [Live Demo](https://athar-karim.github.io/forecasting-engine/)
-- [revenue-flash-dashboard](https://github.com/athar-karim/revenue-flash-dashboard): Monthly Revenue Flash with a gross to invoiced to net waterfall, a versions ladder and a flash-to-ledger bridge. [Live Demo](https://athar-karim.github.io/revenue-flash/)
-- [order-to-billing-revenue-assurance](https://github.com/athar-karim/order-to-billing-revenue-assurance): Follows every implementation project from signed order to first billing, with one verdict per doubtful row. [Live Demo](https://athar-karim.github.io/order-to-billing-check/)
-- [compensation-review-model](https://github.com/athar-karim/compensation-review-model): The annual pay review end to end, with rating calibration, internal parity, budget roll-up and a long-term incentive plan. Hand-built in Excel. [Live Demo](https://athar-karim.github.io/compensation-review/)
-- [workforce-analytics-dashboard](https://github.com/athar-karim/workforce-analytics-dashboard): Headcount, joiners and leavers, turnover and engagement survey results, with filters and drill-downs. Hand-built in Excel. [Live Demo](https://athar-karim.github.io/workforce-dashboard/)
+**Revenue Forecasting and Reporting**
+
+- [Line-Level Revenue Forecaster](https://github.com/athar-karim/revenue-forecasting-engine): Every client and price item forecast on its own, with eight methods back-tested per line. [Live Demo](https://athar-karim.github.io/forecasting-engine/)
+- [Monthly Revenue Flash](https://github.com/athar-karim/revenue-flash-dashboard): Gross to invoiced to net waterfall, a versions ladder and a flash-to-ledger bridge. [Live Demo](https://athar-karim.github.io/revenue-flash/)
+- [Client Revenue Executive Summary](https://github.com/athar-karim/executive-summary): Every client's MRR on one wall, the events that moved it, and decisions ranked by money. [Live Demo](https://athar-karim.github.io/executive-summary/)
+- [Forecast Accuracy Scorecard](https://github.com/athar-karim/forecast-accuracy-scorecard): Account owners ranked on absolute forecast error, so misses cannot cancel, with finance's forecast compared. [Live Demo](https://athar-karim.github.io/forecast-accuracy-scorecard/)
+- [Invoice Variance Commentary](https://github.com/athar-karim/invoice-variance-commentary): Invoices compared line by line, with a materiality rule and a drafted comment per client. [Live Demo](https://athar-karim.github.io/invoice-variance-commentary/)
+
+**Revenue Planning and Commercial Decisions**
+
+- [Acquisition Cost and Payback by Cohort](https://github.com/athar-karim/acquisition-payback): What a deal costs to win, how each signing cohort survives to go-live, and payback three ways. [Live Demo](https://athar-karim.github.io/acquisition-payback/)
+
+**Revenue Operations and Billing Assurance**
+
+- [Order to Billing Revenue Assurance Check](https://github.com/athar-karim/order-to-billing-revenue-assurance): Every implementation project followed from signed order to first billing, with one verdict per doubtful row. [Live Demo](https://athar-karim.github.io/order-to-billing-check/)
+- [Billing Code Tree and Uptake Map](https://github.com/athar-karim/billing-code-and-uptake-map): A master billing-code list tested against real billing, plus a client × service uptake map with one reason per gap. [Live Demo](https://athar-karim.github.io/billing-code-and-uptake-map/)
+
+**Pay, Benefits, and Workforce**
+
+- [Compensation Review Model](https://github.com/athar-karim/compensation-review-model): The annual pay review end to end: rating calibration, internal parity, budget roll-up and a long-term incentive plan. Hand-built in Excel. [Live Demo](https://athar-karim.github.io/compensation-review/)
+- [Workforce and Engagement Dashboard](https://github.com/athar-karim/workforce-analytics-dashboard): Headcount, joiners and leavers, turnover and engagement survey results, with filters and drill-downs. Hand-built in Excel. [Live Demo](https://athar-karim.github.io/workforce-dashboard/)
+- [Attrition and Replacement Cost](https://github.com/athar-karim/attrition-cost): Turnover, reasons for leaving, time to hire and the full cost to replace a leaver, with a raise simulator. Hand-built in Excel. [Live Demo](https://athar-karim.github.io/attrition-cost/)
+- [Benefits Design Toolkit](https://github.com/athar-karim/benefits-toolkit): Four benefit designs (home loan, car programme, exchange-rate allowance, total rewards) costed for employee and company. Hand-built in Excel. [Live Demo](https://athar-karim.github.io/benefits-toolkit/)
+
+**Decision Frameworks**
+
+- [C-STEAM Task Delegation Kit](https://github.com/athar-karim/c-steam-delegation): A year of hand-overs checked against six conditions: is late work the doer's fault or the brief's? [Live Demo](https://athar-karim.github.io/c-steam-delegation/)
+- [Decision Split for Reports](https://github.com/athar-karim/decision-split): What the analyst finishes, what the manager decides, and the cost of mixing them. [Live Demo](https://athar-karim.github.io/decision-split/)
+- [Key-Person Capacity Check](https://github.com/athar-karim/key-person-capacity): Load, overtime and single-point critical work for the experts teams lean on. [Live Demo](https://athar-karim.github.io/key-person-capacity/)
+
+**Portfolio Site**
+
 - [athar-karim.github.io](https://github.com/athar-karim/athar-karim.github.io): The source for my portfolio site and all 24 live browser demos. [Live Site](https://athar-karim.github.io/)
 
 ## How I Build
