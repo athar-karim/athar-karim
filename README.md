@@ -8,7 +8,7 @@ Twenty-six working systems across revenue forecasting and planning, revenue oper
 
 ---
 
-## Featured work
+## Featured Work
 
 <table>
 <tr>
@@ -49,21 +49,21 @@ Leadership's top-down target against the teams' bottom-up plan, the stretch with
 </tr>
 </table>
 
-## All systems
+## All Systems
 
-**Revenue forecasting and reporting**
+**Revenue Forecasting and Reporting**
 [Line-level revenue forecaster](https://athar-karim.github.io/forecasting-engine/) ·
 [Forecast accuracy scorecard](https://athar-karim.github.io/forecast-accuracy-scorecard/) ·
 [Revenue flash](https://athar-karim.github.io/revenue-flash/) ·
 [Client revenue executive summary](https://athar-karim.github.io/executive-summary/) ·
 [Invoice variance commentary](https://athar-karim.github.io/invoice-variance-commentary/)
 
-**Revenue planning and commercial decisions**
+**Revenue Planning and Commercial Decisions**
 [Revenue ambition planner](https://athar-karim.github.io/revenue-ambition-bridge/) ·
 [Price-increase impact and letter campaign](https://athar-karim.github.io/price-increase-impact/) ·
 [Acquisition cost and payback by cohort](https://athar-karim.github.io/acquisition-payback/)
 
-**Revenue operations and billing assurance**
+**Revenue Operations and Billing Assurance**
 [Order to billing check](https://athar-karim.github.io/order-to-billing-check/) ·
 [Billing code tree and uptake map](https://athar-karim.github.io/billing-code-and-uptake-map/) ·
 [Managed-services revenue check](https://athar-karim.github.io/managed-services-revenue-check/) ·
@@ -85,20 +85,22 @@ Leadership's top-down target against the teams' bottom-up plan, the stretch with
 [Decision split for reports](https://athar-karim.github.io/decision-split/) ·
 [Month-end task board](https://athar-karim.github.io/task-board/)
 
-**Apps**
-[Hisab: personal finance app for Android](https://athar-karim.github.io/hisab/)
+**Apps and Tools**
+[Hisab: personal finance app for Android](https://athar-karim.github.io/hisab/) ·
+Data Dummifier (private privacy tool for scrubbing confidential workbooks into synthetic data)
 
 ## Open-Source Repositories
 
-Five of the demos are published as public repos (MIT licence, synthetic data). Each repo links to its live demo.
+The full source for all 24 live browser demos is public on GitHub in the [athar-karim.github.io](https://github.com/athar-karim/athar-karim.github.io) site repo. Five of the demos are also published as standalone public repos (MIT licence, synthetic data), and each links to its live demo.
 
 - [revenue-forecasting-engine](https://github.com/athar-karim/revenue-forecasting-engine): line-level revenue forecaster. Every client and price item is forecast on its own, with eight methods back-tested per line. [Live demo](https://athar-karim.github.io/forecasting-engine/)
 - [revenue-flash-dashboard](https://github.com/athar-karim/revenue-flash-dashboard): monthly revenue flash with a gross to invoiced to net waterfall, a versions ladder and a flash-to-ledger bridge. [Live demo](https://athar-karim.github.io/revenue-flash/)
 - [order-to-billing-revenue-assurance](https://github.com/athar-karim/order-to-billing-revenue-assurance): follows every implementation project from signed order to first billing, with one verdict per doubtful row. [Live demo](https://athar-karim.github.io/order-to-billing-check/)
 - [compensation-review-model](https://github.com/athar-karim/compensation-review-model): the annual pay review end to end, with rating calibration, internal parity, budget roll-up and a long-term incentive plan. Hand-built in Excel. [Live demo](https://athar-karim.github.io/compensation-review/)
 - [workforce-analytics-dashboard](https://github.com/athar-karim/workforce-analytics-dashboard): headcount, joiners and leavers, turnover and engagement survey results, with filters and drill-downs. Hand-built in Excel. [Live demo](https://athar-karim.github.io/workforce-dashboard/)
+- [athar-karim.github.io](https://github.com/athar-karim/athar-karim.github.io): the source for my portfolio site and all 24 live browser demos. [Live site](https://athar-karim.github.io/)
 
-## How I build
+## How I Build
 
 1. **Method first.** I frame the problem and design the rules before any code exists.
 2. **Checks built in.** Forecasts are back-tested, totals reconcile to the ledger, and exceptions are flagged for review.
