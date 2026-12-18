@@ -49,6 +49,18 @@ Leadership's top-down target against the teams' bottom-up plan, the stretch with
 </tr>
 </table>
 
+## Find the Right Dashboard
+
+Start with a pillar guide if you are looking for a specific finance, revenue operations, people analytics, or operations workflow, or open the KPI glossary to match any metric to the live demo that computes it.
+
+| Pillar or Reference Guide | Questions Answered | Systems Covered |
+|---|---|---|
+| [FP&A and Revenue Forecasting](https://athar-karim.github.io/fpa-revenue-forecasting/) | Line-level forecast back-testing, WAPE & bias, gross-to-net flash, executive summaries, variance commentary, pricing, and cohort payback | 8 Live Systems |
+| [Revenue Operations and Billing Assurance](https://athar-karim.github.io/revenue-operations/) | Order-to-billing reconciliation, unbilled revenue leakage, billing code uptake, managed-services checks, and Revenue Ops close workflow | 4 Live Systems |
+| [People Analytics and Compensation](https://athar-karim.github.io/people-analytics/) | Merit review calibration, benefits costing, attrition replacement cost, workforce engagement, recruitment funnel, nine-box weights, and vacancy priority | 7 Live Systems (4 Hand-Built in Excel) |
+| [Operations and Decision Systems](https://athar-karim.github.io/operations-decision-systems/) | Problem register, month-end close task board, report decision split, key-person capacity risk, and C-STEAM delegation (plus Hisab & Data Dummifier) | 5 Core Systems + 2 Tools |
+| [KPI Glossary and Formulas](https://athar-karim.github.io/kpi-glossary/) | Exact formulas for 29 KPIs (WAPE, NRR, payback months, compa-ratio, turnover rate, time to fill, and more) plus the complete 26-system decision matrix | 29 Formulas · All 26 Systems |
+
 ## All Systems
 
 **Revenue Forecasting and Reporting**
